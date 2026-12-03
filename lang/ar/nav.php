@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'dashboard'     => 'لوحة التحكم',
+    'orders'        => 'الطلبات',
+    'customers'     => 'العملاء',
+    'measurements'  => 'القياسات',
+    'production'    => 'الإنتاج',
+    'finance'       => 'المالية',
+    'inventory'     => 'المخزون',
+    'reports'       => 'التقارير',
+    'roles'         => 'الأدوار والصلاحيات',
+    'employees'     => 'الموظفون',
+    'super_admin'   => 'إدارة المنصة',
+    'organizations' => 'المؤسسات',
+    'subscriptions' => 'الاشتراكات',
+    'plans'         => 'خطط الاشتراك',
+    'profile'       => 'الملف الشخصي',
+    'logout'        => 'تسجيل الخروج',
+    'no_org'        => 'لا توجد مؤسسة',
+    'shops'         => 'المحلات',
+    'branches'      => 'الفروع',
+    'services'      => 'الخدمات',
+    'suppliers'     => 'الموردون',
+    'purchases'     => 'المشتريات',
+    'settings'      => 'الإعدادات',
+];

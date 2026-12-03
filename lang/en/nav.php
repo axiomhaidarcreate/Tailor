@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'dashboard'     => 'Dashboard',
+    'orders'        => 'Orders',
+    'customers'     => 'Customers',
+    'measurements'  => 'Measurements',
+    'production'    => 'Production',
+    'finance'       => 'Finance',
+    'inventory'     => 'Inventory',
+    'reports'       => 'Reports',
+    'roles'         => 'Roles & Permissions',
+    'employees'     => 'Employees',
+    'super_admin'   => 'Platform Admin',
+    'organizations' => 'Organizations',
+    'subscriptions' => 'Subscriptions',
+    'plans'         => 'Subscription Plans',
+    'profile'       => 'Profile',
+    'logout'        => 'Logout',
+    'no_org'        => 'No Organization',
+    'shops'         => 'Shops',
+    'branches'      => 'Branches',
+    'services'      => 'Services',
+    'suppliers'     => 'Suppliers',
+    'purchases'     => 'Purchases',
+    'settings'      => 'Settings',
+];
